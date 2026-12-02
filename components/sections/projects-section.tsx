@@ -1,10 +1,21 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
+import { PortfolioNotice } from "@/components/portfolio-notice";
 import { ProjectCard } from "@/components/project-card";
 import { Reveal } from "@/components/reveal";
 import { projects } from "@/lib/content";
 
 export function ProjectsSection() {
+  if (projects.length === 0) {
+    return (
+      <section className="section projects-section" id="projetos" aria-labelledby="projects-title">
+        <Reveal>
+          <PortfolioNotice titleId="projects-title" />
+        </Reveal>
+      </section>
+    );
+  }
+
   return (
     <section className="section projects-section" id="projetos" aria-labelledby="projects-title">
       <Reveal className="section-heading projects-heading">

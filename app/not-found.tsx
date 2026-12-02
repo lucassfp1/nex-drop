@@ -13,8 +13,8 @@ export default function NotFound() {
       <p className="not-found-code" aria-hidden="true">404</p>
       <p className="section-kicker">Esta rota saiu do mapa</p>
       <h1>A página que você procura não está aqui.</h1>
-      <p>Você pode voltar ao início, explorar os projetos ou conversar com a NexDrop.</p>
-      <div className="hero-actions"><Link className="button button-primary" href="/"><ArrowLeft aria-hidden="true" /> Voltar ao início</Link><Link className="button button-secondary" href="/projetos">Ver projetos <ArrowRight aria-hidden="true" /></Link><Link className="text-link" href="/contato">Ir para contato</Link></div>
+      <p>Você pode voltar ao início, conhecer os serviços ou conversar com a NexDrop.</p>
+      <div className="hero-actions"><Link className="button button-primary" href="/"><ArrowLeft aria-hidden="true" /> Voltar ao início</Link><Link className="button button-secondary" href="/servicos">Ver serviços <ArrowRight aria-hidden="true" /></Link><Link className="text-link" href="/contato">Ir para contato</Link></div>
     </main>
   );
 }

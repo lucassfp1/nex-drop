@@ -13,7 +13,7 @@ export const siteConfig = {
   email: "lucasferpa2026@gmail.com",
   instagram: "https://www.instagram.com/nex.dropbr/",
   instagramLabel: "@nex.dropbr",
-  whatsappNumber: "5521980388966",
+  whatsappNumber: "5521970565367",
   whatsappMessage: "Olá! Vi o site da NexDrop e gostaria de conversar sobre um novo projeto.",
 } as const;
 

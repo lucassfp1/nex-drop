@@ -2,7 +2,8 @@ import type { MetadataRoute } from "next";
 import { projects } from "@/lib/content";
 import { siteUrl } from "@/lib/site";
 
-const staticRoutes = ["", "/projetos", "/servicos", "/contato", "/politica-de-privacidade"];
+const hasProjects = projects.length > 0;
+const staticRoutes = ["", ...(hasProjects ? ["/projetos"] : []), "/servicos", "/contato", "/politica-de-privacidade"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticEntries: MetadataRoute.Sitemap = staticRoutes.map((path, index) => ({

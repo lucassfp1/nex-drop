@@ -2,9 +2,13 @@ import { projects } from "@/lib/content";
 import { siteConfig, siteUrl } from "@/lib/site";
 
 export function GET() {
-  const projectLines = projects
-    .map((project) => `- ${project.name} (${project.status}): ${siteUrl}/projetos/${project.slug}`)
-    .join("\n");
+  const hasProjects = projects.length > 0;
+  const projectsPageLine = hasProjects ? `- Projetos: ${siteUrl}/projetos\n` : "";
+  const projectsSection = hasProjects
+    ? `## Projetos públicos\n${projects
+        .map((project) => `- ${project.name} (${project.status}): ${siteUrl}/projetos/${project.slug}`)
+        .join("\n")}\n\n`
+    : "";
 
   const content = `# NexDrop
 
@@ -22,15 +26,11 @@ Advogados, dentistas, clínicas, personal trainers, contadores, arquitetos, cons
 
 ## Páginas principais
 - Início: ${siteUrl}
-- Projetos: ${siteUrl}/projetos
-- Serviços: ${siteUrl}/servicos
+${projectsPageLine}- Serviços: ${siteUrl}/servicos
 - Contato: ${siteUrl}/contato
 - Política de privacidade: ${siteUrl}/politica-de-privacidade
 
-## Projetos públicos
-${projectLines}
-
-## Contato público
+${projectsSection}## Contato público
 - WhatsApp: https://wa.me/${siteConfig.whatsappNumber}
 - Instagram: ${siteConfig.instagram}
 - E-mail: mailto:${siteConfig.email}

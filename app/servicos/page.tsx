@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, Check } from "lucide-react";
 import { PageIntro } from "@/components/page-intro";
+import { projects } from "@/lib/content";
 import { createMetadata } from "@/lib/metadata";
 import { whatsappUrl } from "@/lib/site";
 
@@ -35,8 +36,17 @@ export default function ServicesPage() {
           ))}
         </div>
         <div className="internal-links-panel">
-          <p>Quer ver como essa abordagem aparece na prática?</p>
-          <Link className="text-link" href="/projetos">Conheça os projetos da NexDrop <ArrowRight aria-hidden="true" /></Link>
+          {projects.length > 0 ? (
+            <>
+              <p>Quer ver como essa abordagem aparece na prática?</p>
+              <Link className="text-link" href="/projetos">Conheça os projetos da NexDrop <ArrowRight aria-hidden="true" /></Link>
+            </>
+          ) : (
+            <>
+              <p>Quer entender o que faz sentido para o seu negócio?</p>
+              <Link className="text-link" href="/contato">Fale com a NexDrop <ArrowRight aria-hidden="true" /></Link>
+            </>
+          )}
         </div>
       </section>
       <section className="compact-cta"><h2>Vamos transformar a percepção do seu negócio?</h2><a className="button button-primary" href={whatsappUrl} target="_blank" rel="noreferrer">Solicitar projeto <ArrowUpRight aria-hidden="true" /></a></section>
