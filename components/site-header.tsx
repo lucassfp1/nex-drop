@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { ArrowUpRight, Menu, X } from "lucide-react";
+import { Logo } from "@/components/logo";
 import { primaryNav, whatsappUrl } from "@/lib/site";
 
 export function SiteHeader() {
@@ -58,8 +59,8 @@ export function SiteHeader() {
 
   return (
     <header className={`site-header${scrolled ? " is-scrolled" : ""}`}>
-      <Link href="/" className="brand" aria-label="NexDrop — página inicial" onClick={() => setMenuOpen(false)}>
-        NEXDROP<span>.</span>
+      <Link href="/" className="logo-link" aria-label="NexDrop — página inicial" onClick={() => setMenuOpen(false)}>
+        <Logo />
       </Link>
 
       <nav className="desktop-nav" aria-label="Navegação principal">

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
+import { Logo } from "@/components/logo";
 import { SocialLinks } from "@/components/social-links";
 import { whatsappUrl } from "@/lib/site";
 
@@ -7,8 +8,8 @@ export function SiteFooter() {
   return (
     <footer className="site-footer">
       <div className="footer-top">
-        <Link href="/" className="brand" aria-label="NexDrop — página inicial">
-          NEXDROP<span>.</span>
+        <Link href="/" className="logo-link" aria-label="NexDrop — página inicial">
+          <Logo className="site-logo-footer" />
         </Link>
         <p>Sites profissionais para negócios de serviço, com contato direto pelo WhatsApp.</p>
         <a href={whatsappUrl} target="_blank" rel="noreferrer">

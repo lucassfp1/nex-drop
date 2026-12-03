@@ -141,15 +141,21 @@ a {
   box-shadow: 0 6px 20px var(--shadow);
 }
 
-.brand {
+.logo-link {
+  display: inline-flex;
+  align-items: center;
   width: max-content;
-  font-size: 0.95rem;
-  font-weight: 700;
-  letter-spacing: -0.01em;
 }
 
-.brand span {
-  color: var(--text-muted);
+/* altura definida aqui; a largura acompanha a proporção da imagem */
+.site-logo {
+  display: block;
+  width: auto;
+  height: 24px;
+}
+
+.site-logo-footer {
+  height: 30px;
 }
 
 .desktop-nav {
@@ -1516,6 +1522,14 @@ a {
 }
 
 @media (max-width: 640px) {
+  .site-logo {
+    height: 20px;
+  }
+
+  .site-logo-footer {
+    height: 26px;
+  }
+
   .site-header,
   .site-header.is-scrolled {
     width: calc(100% - 20px);
@@ -1627,10 +1641,6 @@ a {
 }
 
 @media (max-width: 360px) {
-  .brand {
-    font-size: 0.85rem;
-  }
-
   .social-links > a {
     grid-template-columns: auto minmax(0, 1fr);
   }
