@@ -12,14 +12,14 @@ export function GET() {
 
   const content = `# NexDrop
 
-NexDrop é um estúdio digital que cria sites estratégicos para profissionais e negócios de serviço.
+NexDrop cria sites profissionais para negócios de serviço, com WhatsApp integrado. O prazo comunicado é de 1 a 3 dias, contados a partir do conteúdo reunido.
 
 ## Serviços
-- Estratégia e arquitetura de conteúdo para sites
-- Design responsivo e direção visual
-- Desenvolvimento de sites
-- Estrutura técnica para SEO
-- Integrações com WhatsApp, formulários e redes sociais quando necessárias
+- Estrutura de páginas e organização dos textos
+- Layout para celular e computador
+- Botão de WhatsApp com mensagem pronta e links para Instagram e e-mail
+- Estrutura técnica para o Google (sem promessa de posição)
+- Configuração de domínio, hospedagem e publicação
 
 ## Públicos atendidos
 Advogados, dentistas, clínicas, personal trainers, contadores, arquitetos, consultores, negócios locais e outros prestadores de serviço.

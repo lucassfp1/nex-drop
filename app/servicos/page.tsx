@@ -7,28 +7,28 @@ import { createMetadata } from "@/lib/metadata";
 import { whatsappUrl } from "@/lib/site";
 
 export const metadata: Metadata = createMetadata({
-  title: "Serviços de criação de sites estratégicos",
-  description: "Estratégia, design, desenvolvimento, SEO técnico e integrações para sites de profissionais e negócios de serviço.",
+  title: "Serviços de criação de sites",
+  description: "Estrutura, textos, layout para celular, WhatsApp, estrutura técnica para o Google e publicação: o que entra em um site da NexDrop.",
   path: "/servicos",
 });
 
 const deliverables = [
-  ["Estratégia e estrutura", "Definição da jornada, hierarquia das páginas e mensagens principais."],
-  ["Design responsivo", "Interfaces próprias, pensadas para leitura e ação em cada tamanho de tela."],
-  ["Desenvolvimento", "Implementação rápida, acessível e preparada para publicação."],
-  ["SEO técnico", "Metadata, headings, sitemap, robots e base semântica para indexação."],
-  ["Integrações", "WhatsApp, formulários, redes sociais e ferramentas adequadas ao projeto."],
-  ["Publicação", "Revisão final, configuração técnica e apoio para colocar o site no ar."],
+  ["Estrutura e textos", "Definimos quais páginas o site precisa e organizamos os textos para explicar o que você faz e como contratar."],
+  ["Layout para celular e computador", "Criado a partir da sua marca e revisado em celular, tablet e computador antes da publicação."],
+  ["WhatsApp e contatos", "Botão de WhatsApp com mensagem pronta, fixo no celular, e links para Instagram e e-mail quando fizer sentido."],
+  ["Estrutura técnica para o Google", "Títulos, descrições, sitemap e marcação técnica para as páginas serem lidas e indexadas. Posição nos resultados não é garantida."],
+  ["Domínio e hospedagem", "Ajudamos a escolher e configurar. As contas podem ficar registradas em nome do seu negócio."],
+  ["Publicação", "Revisão final com você e site no ar no seu domínio."],
 ];
 
 export default function ServicesPage() {
   return (
     <main id="conteudo">
-      <PageIntro eyebrow="Serviços" title="Sites sob medida para negócios que vendem confiança." description="A NexDrop une estratégia, design e desenvolvimento para transformar presença digital em uma ferramenta real de posicionamento e contato." currentLabel="Serviços" />
+      <PageIntro eyebrow="Serviços" title="O que a NexDrop faz no seu site." description="Da organização dos textos à publicação: o necessário para o site ficar no ar e levar o cliente até o seu WhatsApp." currentLabel="Serviços" />
       <section className="section service-deliverables" aria-labelledby="deliverables-title">
         <div className="section-heading split-heading">
-          <div><p className="section-kicker">Escopo</p><h2 id="deliverables-title">O que um projeto pode incluir.</h2></div>
-          <p>O escopo final depende do objetivo do seu negócio. Você recebe uma proposta específica, não um pacote genérico.</p>
+          <div><p className="section-kicker">Escopo</p><h2 id="deliverables-title">O que pode entrar no seu site.</h2></div>
+          <p>O que entra em cada site é definido na primeira conversa e aparece por escrito na proposta.</p>
         </div>
         <div className="deliverables-list">
           {deliverables.map(([title, text]) => (
@@ -49,7 +49,7 @@ export default function ServicesPage() {
           )}
         </div>
       </section>
-      <section className="compact-cta"><h2>Vamos transformar a percepção do seu negócio?</h2><a className="button button-primary" href={whatsappUrl} target="_blank" rel="noreferrer">Solicitar projeto <ArrowUpRight aria-hidden="true" /></a></section>
+      <section className="compact-cta"><h2>Vamos conversar sobre o seu site?</h2><a className="button button-primary" href={whatsappUrl} target="_blank" rel="noreferrer">Falar no WhatsApp <ArrowUpRight aria-hidden="true" /></a></section>
     </main>
   );
 }

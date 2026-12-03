@@ -27,7 +27,7 @@ export function MobileCta() {
 
   return (
     <a className={`mobile-sticky-cta${visible ? " is-visible" : ""}`} href={whatsappUrl} target="_blank" rel="noreferrer">
-      Solicitar projeto <ArrowUpRight aria-hidden="true" />
+      Falar no WhatsApp <ArrowUpRight aria-hidden="true" />
     </a>
   );
 }

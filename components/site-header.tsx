@@ -112,7 +112,7 @@ export function SiteHeader() {
           rel="noreferrer"
           tabIndex={menuOpen ? 0 : -1}
         >
-          Começar um projeto <ArrowUpRight aria-hidden="true" />
+          Falar no WhatsApp <ArrowUpRight aria-hidden="true" />
         </a>
       </div>
     </header>

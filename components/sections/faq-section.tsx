@@ -7,8 +7,8 @@ export function FaqSection() {
   return (
     <section className="section faq-section" id="faq" aria-labelledby="faq-title">
       <Reveal className="section-heading split-heading">
-        <div><p className="section-kicker">Perguntas frequentes</p><h2 id="faq-title">O que você precisa saber antes de começar.</h2></div>
-        <p>Ainda ficou com alguma dúvida? <Link href="/contato">Converse com a NexDrop</Link>.</p>
+        <div><p className="section-kicker">Perguntas frequentes</p><h2 id="faq-title">Dúvidas comuns antes de começar.</h2></div>
+        <p>Não encontrou a sua? <Link href="/contato">Fale com a NexDrop</Link>.</p>
       </Reveal>
       <Reveal className="faq-list">
         {faqs.map((faq) => (

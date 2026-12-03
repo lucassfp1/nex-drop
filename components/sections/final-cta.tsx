@@ -7,11 +7,11 @@ export function FinalCta() {
   return (
     <section className="final-cta" aria-labelledby="final-cta-title">
       <Reveal>
-        <p className="section-kicker">A próxima decisão começa online</p>
-        <h2 id="final-cta-title">Seu cliente está pesquisando.<span>O que ele encontra quando chega até você?</span></h2>
+        <p className="section-kicker">Próximo passo</p>
+        <h2 id="final-cta-title">Conte sobre o seu negócio pelo WhatsApp.<span>Você recebe uma proposta com escopo, prazo e valor.</span></h2>
         <div className="final-actions">
-          <a className="button button-primary" href={whatsappUrl} target="_blank" rel="noreferrer">Começar meu projeto <ArrowUpRight aria-hidden="true" /></a>
-          <Link className="text-link" href="/contato">Ver formas de contato</Link>
+          <a className="button button-primary" href={whatsappUrl} target="_blank" rel="noreferrer">Falar no WhatsApp <ArrowUpRight aria-hidden="true" /></a>
+          <Link className="text-link" href="/contato">Outras formas de contato</Link>
         </div>
       </Reveal>
     </section>

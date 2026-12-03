@@ -24,37 +24,42 @@ export const faqs = [
   {
     question: "Quanto custa criar um site?",
     answer:
-      "O investimento depende do escopo, quantidade de páginas, conteúdo e integrações necessárias. Depois de entender o seu negócio, a NexDrop apresenta uma proposta adequada ao projeto, sem publicar um preço genérico que não represente a sua necessidade.",
+      "O valor depende do número de páginas, do conteúdo e das integrações. Depois de uma conversa rápida pelo WhatsApp, você recebe uma proposta com escopo, prazo e valor.",
   },
   {
     question: "Quanto tempo leva para o site ficar pronto?",
     answer:
-      "O prazo é definido após o diagnóstico e varia conforme o tamanho do projeto e a agilidade nas aprovações. O cronograma é combinado antes do início, com etapas claras de estratégia, design, desenvolvimento e publicação.",
+      "De 1 a 3 dias, contados a partir do momento em que textos, fotos e informações estão reunidos. Se o site precisar de mais páginas ou integrações, o prazo é combinado antes de começar.",
   },
   {
     question: "Preciso já ter domínio e hospedagem?",
     answer:
-      "Não. Se você ainda não tiver domínio ou hospedagem, orientamos a escolha e a configuração. As contas e os acessos podem permanecer em nome do seu negócio.",
+      "Não. Se ainda não tiver, ajudamos a escolher e configurar. O domínio e a hospedagem podem ficar registrados em nome do seu negócio.",
+  },
+  {
+    question: "Preciso ter textos e fotos prontos?",
+    answer:
+      "Ajuda, mas não é obrigatório. Na primeira conversa dizemos o que é preciso reunir para o site ficar completo.",
   },
   {
     question: "O site funciona bem no celular?",
     answer:
-      "Sim. Cada projeto é pensado para telas pequenas desde o início, com navegação, leitura e botões adequados para uso no celular.",
+      "Sim. O layout é montado primeiro para telas pequenas e revisado no celular, no tablet e no computador antes da publicação.",
   },
   {
     question: "O site pode aparecer no Google?",
     answer:
-      "O site é entregue com estrutura técnica preparada para indexação, conteúdo semântico, metadata e sitemap. A posição nos resultados depende de fatores externos e de uma estratégia contínua; não prometemos colocação garantida.",
+      "O site é entregue com títulos, descrições, sitemap e marcação técnica para o Google conseguir ler as páginas. A posição nos resultados depende da concorrência e de trabalho contínuo, por isso não prometemos colocação.",
   },
   {
     question: "Vocês integram o site ao WhatsApp?",
     answer:
-      "Sim. O WhatsApp pode ser incluído nos pontos mais importantes da jornada, com mensagem inicial preparada para facilitar o primeiro contato.",
+      "Sim. O botão abre uma conversa com mensagem inicial pronta e aparece nos principais pontos da página. No celular, ele também fica fixo na parte de baixo da tela.",
   },
   {
-    question: "Posso solicitar alterações depois?",
+    question: "Posso pedir alterações depois?",
     answer:
-      "Sim. O formato de manutenção e futuras melhorias é combinado de acordo com o projeto. Também avaliamos a necessidade de uma área de edição de conteúdo.",
+      "Sim. Mudanças depois da publicação são combinadas caso a caso, de acordo com o tamanho do ajuste.",
   },
   {
     question: "A NexDrop cria sites para quais tipos de negócio?",

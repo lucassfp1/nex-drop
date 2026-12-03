@@ -15,9 +15,9 @@ const googleVerification = process.env.GOOGLE_SITE_VERIFICATION?.trim();
 const gaMeasurementId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID?.trim();
 const analyticsEnabled = process.env.NEXT_PUBLIC_ENABLE_ANALYTICS === "true";
 const baseMetadata = createMetadata({
-  title: "Sites estratégicos para negócios de serviço",
+  title: "Sites profissionais para negócios de serviço",
   description:
-    "A NexDrop cria sites para profissionais e negócios que querem aumentar autoridade, confiança e geração de contatos.",
+    "A NexDrop cria sites para profissionais e negócios de serviço: feitos para o celular, com WhatsApp integrado e no ar em 1 a 3 dias.",
   path: "/",
 });
 
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   ...baseMetadata,
   metadataBase: new URL(siteUrl),
   title: {
-    default: "NexDrop — Sites estratégicos para negócios de serviço",
+    default: "NexDrop — Sites profissionais para negócios de serviço",
     template: "%s | NexDrop",
   },
   applicationName: siteConfig.name,

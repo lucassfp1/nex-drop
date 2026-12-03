@@ -10,7 +10,7 @@ export function SiteFooter() {
         <Link href="/" className="brand" aria-label="NexDrop — página inicial">
           NEXDROP<span>.</span>
         </Link>
-        <p>Sites estratégicos para negócios que precisam ser levados a sério.</p>
+        <p>Sites profissionais para negócios de serviço, com contato direto pelo WhatsApp.</p>
         <a href={whatsappUrl} target="_blank" rel="noreferrer">
           WhatsApp <ArrowUpRight aria-hidden="true" />
         </a>

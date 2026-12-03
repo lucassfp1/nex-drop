@@ -9,7 +9,7 @@ export const siteConfig = {
   name: "NexDrop",
   legalName: "NexDrop",
   description:
-    "Estúdio digital que cria sites estratégicos para profissionais e negócios de serviço aumentarem autoridade, confiança e geração de contatos.",
+    "Sites profissionais para negócios de serviço: feitos para o celular, com WhatsApp integrado e no ar em 1 a 3 dias.",
   email: "lucasferpa2026@gmail.com",
   instagram: "https://www.instagram.com/nex.dropbr/",
   instagramLabel: "@nex.dropbr",
