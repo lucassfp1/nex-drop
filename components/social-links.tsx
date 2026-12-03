@@ -27,6 +27,7 @@ const channels = [
     value: "Iniciar conversa",
     href: whatsappUrl,
     icon: <WhatsAppGlyph />,
+    primary: true,
   },
   {
     label: "Instagram",
@@ -46,7 +47,13 @@ export function SocialLinks({ className = "" }: { className?: string }) {
   return (
     <div className={`social-links${className ? ` ${className}` : ""}`}>
       {channels.map((channel) => (
-        <a href={channel.href} target="_blank" rel="noreferrer" key={channel.label}>
+        <a
+          href={channel.href}
+          target="_blank"
+          rel="noreferrer"
+          key={channel.label}
+          className={"primary" in channel && channel.primary ? "is-primary" : undefined}
+        >
           {channel.icon}
           <span className="social-copy"><small>{channel.label}</small><strong>{channel.value}</strong></span>
           <ArrowUpRight className="social-arrow" aria-hidden="true" />

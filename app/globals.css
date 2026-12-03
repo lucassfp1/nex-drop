@@ -28,6 +28,8 @@
   --hover-soft: rgba(21, 23, 26, 0.05);
   --selection: rgba(21, 23, 26, 0.16);
   --underline: rgba(21, 23, 26, 0.35);
+  --on-accent-muted: rgba(246, 244, 239, 0.78);
+  --on-accent-soft: rgba(246, 244, 239, 0.12);
 
   /* Sombras */
   --shadow: rgba(21, 23, 26, 0.08);
@@ -1223,6 +1225,28 @@ a {
 
 .contact-options.social-links > a {
   padding: 20px;
+}
+
+/* Na página de contato, o WhatsApp é o canal principal: mesmo peso do botão primário */
+.contact-options.social-links > a.is-primary {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.contact-options.social-links > a.is-primary:hover {
+  border-color: var(--accent-hover);
+  background: var(--accent-hover);
+}
+
+.contact-options .is-primary .social-glyph {
+  background: var(--on-accent-soft);
+  color: var(--on-accent);
+}
+
+.contact-options .is-primary .social-copy small,
+.contact-options .is-primary .social-arrow {
+  color: var(--on-accent-muted);
 }
 
 .contact-note {
