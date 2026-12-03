@@ -3,6 +3,7 @@ import { ArrowUpRight } from "lucide-react";
 import { Logo } from "@/components/logo";
 import { SocialLinks } from "@/components/social-links";
 import { NewTabHint } from "@/components/new-tab-hint";
+import { projects } from "@/lib/content";
 import { whatsappUrl } from "@/lib/site";
 
 export function SiteFooter() {
@@ -20,7 +21,7 @@ export function SiteFooter() {
       <SocialLinks className="footer-social-links" />
       <div className="footer-bottom">
         <nav aria-label="Links do rodapé">
-          <Link href="/projetos">Projetos</Link>
+          {projects.length > 0 && <Link href="/projetos">Projetos</Link>}
           <Link href="/servicos">Serviços</Link>
           <Link href="/contato">Contato</Link>
           <Link href="/politica-de-privacidade">Privacidade</Link>

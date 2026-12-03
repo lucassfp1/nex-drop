@@ -4,7 +4,7 @@ import { NewTabHint } from "@/components/new-tab-hint";
 import { segments } from "@/lib/content";
 import { whatsappUrl } from "@/lib/site";
 
-const deliverables = ["Layout pensado para o celular", "Botão de WhatsApp com mensagem pronta", "Estrutura técnica para indexação no Google"];
+const deliverables = ["Layout pensado para o celular", "Botão de WhatsApp com mensagem pronta", "Preparado para o Google ler as páginas"];
 
 // "Para arquitetura e interiores, energia solar, ... e manutenção industrial."
 const segmentsLine = `Para ${new Intl.ListFormat("pt-BR", { type: "conjunction" }).format(segments.map((segment) => segment.toLowerCase()))}.`;

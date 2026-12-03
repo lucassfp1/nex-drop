@@ -19,7 +19,7 @@ export function ProjectsSection() {
   return (
     <section className="section projects-section" id="projetos" aria-labelledby="projects-title">
       <Reveal className="section-heading projects-heading">
-        <div><p className="section-kicker">Selected work</p><h2 id="projects-title">Projetos selecionados</h2></div>
+        <div><p className="section-kicker">Portfólio</p><h2 id="projects-title">Projetos selecionados</h2></div>
         <Link href="/projetos" className="text-link">Ver todos os projetos <ArrowRight aria-hidden="true" /></Link>
       </Reveal>
       <div className="projects-list">

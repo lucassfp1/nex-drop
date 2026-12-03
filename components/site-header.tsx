@@ -5,7 +5,11 @@ import Link from "next/link";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import { Logo } from "@/components/logo";
 import { NewTabHint } from "@/components/new-tab-hint";
+import { projects } from "@/lib/content";
 import { primaryNav, whatsappUrl } from "@/lib/site";
+
+// Sem projetos publicados, o link "Projetos" levaria só ao aviso de portfólio em preparação.
+const navItems = projects.length > 0 ? primaryNav : primaryNav.filter((item) => item.href !== "/#projetos");
 
 export function SiteHeader() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -65,7 +69,7 @@ export function SiteHeader() {
       </Link>
 
       <nav className="desktop-nav" aria-label="Navegação principal">
-        {primaryNav.map((item) => (
+        {navItems.map((item) => (
           <Link key={item.href} href={item.href}>
             {item.label}
           </Link>
@@ -98,7 +102,7 @@ export function SiteHeader() {
         aria-hidden={!menuOpen}
       >
         <nav aria-label="Navegação mobile">
-          {primaryNav.map((item) => (
+          {navItems.map((item) => (
             <Link key={item.href} href={item.href} onClick={() => setMenuOpen(false)} tabIndex={menuOpen ? 0 : -1}>
               {item.label}
             </Link>

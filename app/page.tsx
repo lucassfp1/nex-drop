@@ -6,7 +6,7 @@ import { ProblemSection } from "@/components/sections/problem-section";
 import { ProjectsSection } from "@/components/sections/projects-section";
 import { ProcessSection } from "@/components/sections/strategy-sections";
 import { StructuredData } from "@/components/structured-data";
-import { faqs } from "@/lib/content";
+import { faqs, projects } from "@/lib/content";
 import { siteConfig, siteUrl } from "@/lib/site";
 
 export default function Home() {
@@ -24,15 +24,19 @@ export default function Home() {
     mainEntity: faqs.map((faq) => ({ "@type": "Question", name: faq.question, acceptedAnswer: { "@type": "Answer", text: faq.answer } })),
   };
 
+  // Sem projetos, o aviso "Portfólio em preparação" vem depois do Processo, não logo no começo.
+  const hasProjects = projects.length > 0;
+
   return (
     <main id="conteudo">
       <StructuredData data={organizationData} />
       <StructuredData data={faqData} />
       <Hero />
       <ProblemSection />
-      <ProjectsSection />
+      {hasProjects && <ProjectsSection />}
       <AudiencesSection />
       <ProcessSection />
+      {!hasProjects && <ProjectsSection />}
       <FaqSection />
       <FinalCta />
     </main>
