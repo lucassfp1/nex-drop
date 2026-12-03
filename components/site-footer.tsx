@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { Logo } from "@/components/logo";
 import { SocialLinks } from "@/components/social-links";
+import { NewTabHint } from "@/components/new-tab-hint";
 import { whatsappUrl } from "@/lib/site";
 
 export function SiteFooter() {
@@ -13,7 +14,7 @@ export function SiteFooter() {
         </Link>
         <p>Sites profissionais para negócios de serviço, com contato direto pelo WhatsApp.</p>
         <a href={whatsappUrl} target="_blank" rel="noreferrer">
-          WhatsApp <ArrowUpRight aria-hidden="true" />
+          WhatsApp <ArrowUpRight aria-hidden="true" /><NewTabHint />
         </a>
       </div>
       <SocialLinks className="footer-social-links" />

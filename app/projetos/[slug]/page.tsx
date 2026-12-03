@@ -7,6 +7,7 @@ import { Breadcrumbs } from "@/components/breadcrumbs";
 import { StructuredData } from "@/components/structured-data";
 import { getProject, projects } from "@/lib/content";
 import { createMetadata } from "@/lib/metadata";
+import { NewTabHint } from "@/components/new-tab-hint";
 import { siteUrl, whatsappUrl } from "@/lib/site";
 
 type ProjectPageProps = { params: Promise<{ slug: string }> };
@@ -66,7 +67,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
           <ul className="tag-list" aria-label="Características do projeto">{project.tags.map((tag) => <li key={tag}>{tag}</li>)}</ul>
           <div className="detail-actions">
             <a className="button button-primary" href={project.externalUrl} target="_blank" rel="noreferrer">Ver projeto publicado <ArrowUpRight aria-hidden="true" /></a>
-            <a className="button button-secondary" href={whatsappUrl} target="_blank" rel="noreferrer">Quero um projeto assim <ArrowUpRight aria-hidden="true" /></a>
+            <a className="button button-secondary" href={whatsappUrl} target="_blank" rel="noreferrer">Quero um projeto assim <ArrowUpRight aria-hidden="true" /><NewTabHint /></a>
           </div>
         </div>
 

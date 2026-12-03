@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { ArrowUpRight } from "lucide-react";
+import { NewTabHint } from "@/components/new-tab-hint";
 import { whatsappUrl } from "@/lib/site";
 
 export function MobileCta() {
@@ -27,7 +28,7 @@ export function MobileCta() {
 
   return (
     <a className={`mobile-sticky-cta${visible ? " is-visible" : ""}`} href={whatsappUrl} target="_blank" rel="noreferrer">
-      Falar no WhatsApp <ArrowUpRight aria-hidden="true" />
+      Falar no WhatsApp <ArrowUpRight aria-hidden="true" /><NewTabHint />
     </a>
   );
 }

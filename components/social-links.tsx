@@ -1,4 +1,5 @@
 import { ArrowUpRight, Mail, MessageCircle } from "lucide-react";
+import { NewTabHint } from "@/components/new-tab-hint";
 import { siteConfig, whatsappUrl } from "@/lib/site";
 
 function InstagramGlyph() {
@@ -57,6 +58,7 @@ export function SocialLinks({ className = "" }: { className?: string }) {
           {channel.icon}
           <span className="social-copy"><small>{channel.label}</small><strong>{channel.value}</strong></span>
           <ArrowUpRight className="social-arrow" aria-hidden="true" />
+          {channel.href === whatsappUrl && <NewTabHint />}
         </a>
       ))}
     </div>

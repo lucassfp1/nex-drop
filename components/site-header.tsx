@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import { Logo } from "@/components/logo";
+import { NewTabHint } from "@/components/new-tab-hint";
 import { primaryNav, whatsappUrl } from "@/lib/site";
 
 export function SiteHeader() {
@@ -72,7 +73,7 @@ export function SiteHeader() {
       </nav>
 
       <a className="header-cta" href={whatsappUrl} target="_blank" rel="noreferrer">
-        Solicitar projeto <ArrowUpRight aria-hidden="true" />
+        Solicitar projeto <ArrowUpRight aria-hidden="true" /><NewTabHint />
       </a>
 
       <button
@@ -113,7 +114,7 @@ export function SiteHeader() {
           rel="noreferrer"
           tabIndex={menuOpen ? 0 : -1}
         >
-          Falar no WhatsApp <ArrowUpRight aria-hidden="true" />
+          Falar no WhatsApp <ArrowUpRight aria-hidden="true" /><NewTabHint />
         </a>
       </div>
     </header>

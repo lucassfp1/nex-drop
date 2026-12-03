@@ -1,4 +1,5 @@
 import { ArrowUpRight } from "lucide-react";
+import { NewTabHint } from "@/components/new-tab-hint";
 import { whatsappUrl } from "@/lib/site";
 
 type PortfolioNoticeProps = {
@@ -14,7 +15,7 @@ export function PortfolioNotice({ titleId }: PortfolioNoticeProps) {
         seu negócio pelo WhatsApp.
       </p>
       <a className="button button-primary" href={whatsappUrl} target="_blank" rel="noreferrer">
-        Falar no WhatsApp <ArrowUpRight aria-hidden="true" />
+        Falar no WhatsApp <ArrowUpRight aria-hidden="true" /><NewTabHint />
       </a>
     </div>
   );

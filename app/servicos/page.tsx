@@ -4,6 +4,7 @@ import { ArrowRight, ArrowUpRight, Check } from "lucide-react";
 import { PageIntro } from "@/components/page-intro";
 import { projects } from "@/lib/content";
 import { createMetadata } from "@/lib/metadata";
+import { NewTabHint } from "@/components/new-tab-hint";
 import { whatsappUrl } from "@/lib/site";
 
 export const metadata: Metadata = createMetadata({
@@ -49,7 +50,7 @@ export default function ServicesPage() {
           )}
         </div>
       </section>
-      <section className="compact-cta"><h2>Vamos conversar sobre o seu site?</h2><a className="button button-primary" href={whatsappUrl} target="_blank" rel="noreferrer">Falar no WhatsApp <ArrowUpRight aria-hidden="true" /></a></section>
+      <section className="compact-cta"><h2>Vamos conversar sobre o seu site?</h2><a className="button button-primary" href={whatsappUrl} target="_blank" rel="noreferrer">Falar no WhatsApp <ArrowUpRight aria-hidden="true" /><NewTabHint /></a></section>
     </main>
   );
 }

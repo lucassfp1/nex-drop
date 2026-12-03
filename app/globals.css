@@ -90,10 +90,28 @@ a {
   color: var(--text);
 }
 
+/* o contorno de foco acompanha o canto de cada elemento (sem mudar o raio dele) */
 :focus-visible {
   outline: 2px solid var(--focus);
   outline-offset: 3px;
-  border-radius: 4px;
+}
+
+/* visível só para leitores de tela */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* links de âncora param abaixo do cabeçalho fixo */
+section[id] {
+  scroll-margin-top: 96px;
 }
 
 .skip-link {
@@ -229,8 +247,9 @@ a {
   background: var(--accent-hover);
 }
 
+/* contorno com 5,4:1 sobre o fundo: é a borda que define o botão (WCAG 1.4.11 pede 3:1) */
 .button-secondary {
-  border-color: var(--border-strong);
+  border-color: var(--text-muted);
   background: var(--surface);
   color: var(--text);
 }
@@ -1379,7 +1398,7 @@ a {
     width: 44px;
     height: 44px;
     padding: 0;
-    border: 1px solid var(--border-strong);
+    border: 1px solid var(--text-muted);
     border-radius: var(--radius-sm);
     background: var(--surface);
     color: var(--text);
