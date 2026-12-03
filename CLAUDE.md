@@ -3,7 +3,8 @@
 # NexDrop — site institucional
 
 Site da NexDrop, agência de criação de sites para prestadores de serviço
-(advocacia, odontologia, contabilidade, personal trainers, arquitetura, etc.).
+(arquitetura e interiores, energia solar, móveis planejados, construção de
+piscinas e manutenção industrial).
 Objetivo do site: levar o visitante a chamar no WhatsApp.
 
 ## Stack e comandos
@@ -46,7 +47,7 @@ Direção: profissional, sóbrio e confiável. Nada de visual "feito por IA".
   espaçamento normal (no máximo -0.02em) e `line-height` entre 1.1 e 1.2.
 - Cantos arredondados, botão de WhatsApp visível na primeira seção, botão fixo
   de WhatsApp no mobile, animações discretas de entrada.
-- **Cabeçalho:** barra flutuante com cantos arredondados, logo `NEXDROP.`,
+- **Cabeçalho:** barra flutuante com cantos arredondados, logo (ver "Marca"),
   navegação centralizada e botão "Solicitar projeto" à direita. Fundo sólido
   igual ao do site, borda fina, sem `backdrop-filter`. O estado `is-scrolled`
   continua funcionando, com fundo opaco para o conteúdo não passar por baixo.
@@ -56,8 +57,17 @@ Direção: profissional, sóbrio e confiável. Nada de visual "feito por IA".
   maiúsculas, numeração decorativa, ícones de emoji.
 - Respeitar `prefers-reduced-motion`. Testar em mobile estreito, tablet e
   desktop largo.
-- Tudo que carrega a identidade visual (`themeColor` do layout, `icon.svg`,
+- Tudo que carrega a identidade visual (`themeColor` do layout, `icon.png`, `apple-icon.png`,
   imagens `opengraph-image` e `twitter-image`) segue a mesma paleta.
+
+## Marca
+
+- A logo vive em `public/brand/nexdrop-logo.png` e é usada só pelo
+  `components/logo.tsx` (a imagem de compartilhamento lê o mesmo arquivo).
+- Nunca recriar a logo com texto e nunca esticar: a altura vem do CSS e a
+  largura acompanha a proporção.
+- Os ícones (`app/icon.png` e `app/apple-icon.png`) são o "N" recortado da
+  própria logo, preto sobre off-white.
 
 ## Conteúdo
 
