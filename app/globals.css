@@ -123,16 +123,12 @@ a {
   transition: width 250ms ease, margin-top 250ms ease, box-shadow 250ms ease, border-color 250ms ease;
 }
 
+/* rolando: o fundo continua opaco (o conteúdo não aparece por baixo) e a borda fica mais forte */
 .site-header.is-scrolled {
   width: min(100% - 24px, 1240px);
   margin-top: 8px;
   border-color: var(--border-strong);
-  box-shadow: 0 10px 30px var(--shadow);
-}
-
-.site-header :focus-visible,
-.site-footer :focus-visible {
-  outline-color: var(--focus);
+  box-shadow: 0 6px 20px var(--shadow);
 }
 
 .brand {
@@ -149,7 +145,7 @@ a {
 .desktop-nav {
   display: flex;
   gap: 28px;
-  color: var(--text-muted);
+  color: var(--text-muted-strong);
   font-size: 0.9rem;
 }
 
@@ -800,6 +796,7 @@ a {
 
 .site-footer {
   padding: 56px var(--page-gutter) 28px;
+  border-top: 1px solid var(--border);
   background: var(--bg);
   color: var(--text);
 }
@@ -925,25 +922,6 @@ a {
 .social-arrow {
   width: 16px;
   height: 16px;
-  color: var(--text-muted);
-}
-
-.site-footer .social-links > a {
-  border-color: var(--border);
-  background: var(--surface);
-}
-
-.site-footer .social-links > a:hover {
-  border-color: var(--border-strong);
-}
-
-.site-footer .social-glyph {
-  background: var(--bg);
-  color: var(--text);
-}
-
-.site-footer .social-copy small,
-.site-footer .social-arrow {
   color: var(--text-muted);
 }
 
@@ -1330,7 +1308,7 @@ a {
 /* TABLET / MOBILE */
 
 @media (max-width: 900px) {
-  /* espaço para o botão fixo de WhatsApp sem expor fundo claro abaixo do rodapé */
+  /* espaço para o botão fixo de WhatsApp não cobrir o fim do rodapé */
   .site-footer {
     padding-bottom: calc(100px + env(safe-area-inset-bottom));
   }
@@ -1352,7 +1330,7 @@ a {
     width: 44px;
     height: 44px;
     padding: 0;
-    border: 1px solid var(--border);
+    border: 1px solid var(--border-strong);
     border-radius: var(--radius-sm);
     background: var(--surface);
     color: var(--text);
@@ -1402,15 +1380,9 @@ a {
     font-weight: 600;
   }
 
-  .mobile-menu-cta.button-primary {
+  .mobile-menu-cta {
     width: 100%;
     margin-top: 32px;
-    background: var(--accent);
-    color: var(--on-accent);
-  }
-
-  .mobile-menu-cta.button-primary:hover {
-    background: var(--accent-hover);
   }
 
   .mobile-sticky-cta {
