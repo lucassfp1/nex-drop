@@ -22,7 +22,7 @@ NexDrop cria sites profissionais para negócios de serviço, com WhatsApp integr
 - Configuração de domínio, hospedagem e publicação
 
 ## Públicos atendidos
-Advogados, dentistas, clínicas, personal trainers, contadores, arquitetos, consultores, negócios locais e outros prestadores de serviço.
+Arquitetura e interiores, energia solar, móveis planejados, construção de piscinas e manutenção industrial.
 
 ## Páginas principais
 - Início: ${siteUrl}

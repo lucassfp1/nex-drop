@@ -613,8 +613,7 @@ a {
 
 .audience-summary ul {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0 24px;
+  grid-template-columns: 1fr;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -1581,10 +1580,6 @@ a {
 
   .project-card.has-wide-artwork .project-image {
     aspect-ratio: 16 / 9;
-  }
-
-  .audience-summary ul {
-    grid-template-columns: 1fr;
   }
 
   .capability-list article {

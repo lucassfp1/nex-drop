@@ -3,14 +3,11 @@ import { ArrowUpRight, FileText, Globe, LayoutTemplate, MessageCircle, Search } 
 import { Reveal } from "@/components/reveal";
 
 const audiences = [
-  "Advocacia",
-  "Odontologia",
-  "Clínicas",
-  "Personal trainers",
-  "Contabilidade",
-  "Arquitetura",
-  "Consultoria",
-  "Negócios locais",
+  "Arquitetura e interiores",
+  "Energia solar",
+  "Móveis planejados",
+  "Construção de piscinas",
+  "Manutenção industrial",
 ];
 
 const capabilities = [

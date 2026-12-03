@@ -9,7 +9,7 @@ export function Hero() {
     <section className="hero" aria-labelledby="hero-title">
       <div className="hero-copy">
         <p className="eyebrow">Criação de sites</p>
-        <h1 id="hero-title">Sites profissionais para negócios de serviço. No ar em 1 a 3 dias.</h1>
+        <h1 id="hero-title">Sites profissionais para negócios de serviço.</h1>
         <p className="hero-description">
           Cada site é desenhado para o seu negócio, funciona bem no celular e leva o cliente direto para o seu WhatsApp.
         </p>
