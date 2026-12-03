@@ -22,40 +22,47 @@ Objetivo do site: levar o visitante a chamar no WhatsApp.
 - Prazo de entrega comunicado ao cliente: de 1 a 3 dias.
 - Não prometer posição no Google. Não publicar preços.
 
-## Design (reformulação em andamento)
+## Design
 
-Direção: profissional, claro e confiável. Nada de visual "feito por IA".
+Direção: profissional, sóbrio e confiável. Nada de visual "feito por IA".
 
-- Tema claro como base. Tokens em `:root` no `globals.css`; nunca escrever cor
-  solta (hex ou rgba) fora dos tokens. Ponto de partida, ajustável:
-  fundo `#F6F4EF`, superfície `#FFFFFF`, texto `#15171A`, texto secundário
-  `#565B63`, borda `rgba(21,23,26,0.12)`, destaque `#1F4FD8`,
-  faixa escura `#0E1013`.
-- Uma única cor de destaque. Contraste mínimo de 4,5:1 em texto normal
-  (WCAG AA); conferir antes de entregar.
-- Tipografia: títulos em fonte serifada editorial (via `next/font/google`),
-  corpo em Geist Sans. Títulos com espaçamento normal (no máximo -0.02em) e
-  `line-height` entre 1.1 e 1.2. Nada de títulos gigantes e apertados.
+- **Site inteiro claro e monocromático.** Fundo off-white; texto em preto e
+  tons de cinza. Sem faixa escura (cabeçalho, menu mobile e rodapé também são
+  claros) e **sem nenhuma cor de destaque** (nada de azul ou outra cor).
+- Tokens em `:root` no `globals.css`; nunca escrever cor solta (hex ou rgba)
+  fora dos tokens. Valores:
+  fundo `#F6F4EF`, superfície (cards) `#FBFAF7`, texto `#15171A`, texto
+  secundário forte `#3A3E44`, texto secundário `#5F646B`, borda
+  `rgba(21,23,26,0.14)`, borda forte `rgba(21,23,26,0.28)`.
+  O token `--accent` existe e aponta para o preto (`--ink`), para que uma cor
+  futura seja trocada em um só lugar. Não criar outro grupo de cores.
+- Hierarquia sem cor: peso e tamanho da fonte, contraste e bordas finas.
+  Botão primário = preto sólido com texto off-white. Botão secundário =
+  contorno fino com texto preto. Links = preto ou cinza escuro com
+  sublinhado. Foco visível = contorno preto de 2px com afastamento.
+- Contraste mínimo de 4,5:1 em texto normal (WCAG AA); conferir e informar
+  os valores antes de entregar.
+- Tipografia: títulos em Source Serif 4, corpo em Geist Sans. Títulos com
+  espaçamento normal (no máximo -0.02em) e `line-height` entre 1.1 e 1.2.
 - Cantos arredondados, botão de WhatsApp visível na primeira seção, botão fixo
   de WhatsApp no mobile, animações discretas de entrada.
-- **Manter o cabeçalho atual** (barra flutuante escura, cantos arredondados,
-  logo `NEXDROP.`, navegação centralizada, botão branco "Solicitar projeto"
-  à direita). Ele fica escuro de propósito, como contraste sobre o fundo
-  claro. Ajustar apenas o necessário: fundo sólido em vez de translúcido,
-  sem `backdrop-filter`, cores de texto e foco com contraste adequado.
-  O menu mobile e o rodapé seguem a mesma faixa escura.
-- **Proibido:** vidro com blur, brilhos radiais, mockups inclinados em 3D,
-  barra de navegador falsa, grade de linhas no fundo, faixa rolante de nichos,
-  rótulos minúsculos em fonte mono e maiúsculas, numeração 01–05 repetida,
-  ícones de emoji.
+- **Cabeçalho:** barra flutuante com cantos arredondados, logo `NEXDROP.`,
+  navegação centralizada e botão "Solicitar projeto" à direita. Fundo sólido
+  igual ao do site, borda fina, sem `backdrop-filter`. O estado `is-scrolled`
+  continua funcionando, com fundo opaco para o conteúdo não passar por baixo.
+- **Proibido:** cor de destaque, faixa escura, vidro com blur, brilhos
+  radiais, mockups inclinados em 3D, barra de navegador falsa, grade de linhas
+  no fundo, faixa rolante de nichos, rótulos minúsculos em fonte mono e
+  maiúsculas, numeração decorativa, ícones de emoji.
 - Respeitar `prefers-reduced-motion`. Testar em mobile estreito, tablet e
   desktop largo.
+- Tudo que carrega a identidade visual (`themeColor` do layout, `icon.svg`,
+  imagens `opengraph-image` e `twitter-image`) segue a mesma paleta.
 
 ## Conteúdo
 
 - Nunca inventar depoimentos, métricas, clientes, certificações ou resultados.
-- Não afirmar o que o site não consegue provar ("sem pacotes genéricos",
-  "não revendemos template" e semelhantes).
+- Não afirmar o que o site não consegue provar.
 - Portfólio: enquanto não houver demonstrações, mostrar o aviso "Portfólio em
   preparação". Manter o tipo `Project` e a rota `/projetos/[slug]` prontos
   para receber projetos novos. Sem projetos, `/projetos` fica com `noindex` e
