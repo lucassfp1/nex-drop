@@ -1,14 +1,7 @@
 import Link from "next/link";
 import { ArrowUpRight, FileText, Globe, LayoutTemplate, MessageCircle, Search } from "lucide-react";
 import { Reveal } from "@/components/reveal";
-
-const audiences = [
-  "Arquitetura e interiores",
-  "Energia solar",
-  "Móveis planejados",
-  "Construção de piscinas",
-  "Manutenção industrial",
-];
+import { segments } from "@/lib/content";
 
 const capabilities = [
   { title: "Estrutura e textos", text: "Organizamos as páginas e os textos para o cliente entender o que você faz e como contratar.", icon: FileText },
@@ -29,7 +22,7 @@ export function AudiencesSection() {
         <div className="audience-summary">
           <p className="card-label">Para quem criamos</p>
           <h3>Profissionais e negócios de serviço em que o cliente precisa confiar antes de contratar.</h3>
-          <ul>{audiences.map((audience) => <li key={audience}>{audience}</li>)}</ul>
+          <ul>{segments.map((segment) => <li key={segment}>{segment}</li>)}</ul>
           <Link href="/servicos">Ver os serviços em detalhe <ArrowUpRight aria-hidden="true" /></Link>
         </div>
         <div className="capability-list">

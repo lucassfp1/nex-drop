@@ -20,6 +20,15 @@ export type Project = {
 
 export const projects: Project[] = [];
 
+// Segmentos atendidos: usados no hero e no bloco "Para quem criamos".
+export const segments = [
+  "Arquitetura e interiores",
+  "Energia solar",
+  "Móveis planejados",
+  "Construção de piscinas",
+  "Manutenção industrial",
+];
+
 export const faqs = [
   {
     question: "Quanto custa criar um site?",

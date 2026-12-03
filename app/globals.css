@@ -290,8 +290,56 @@ section[id] {
   border-bottom: 1px solid var(--border);
 }
 
+/* desktop: texto à esquerda, segmentos à direita */
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(300px, 0.6fr);
+  align-items: center;
+  gap: 64px;
+}
+
 .hero-copy {
   max-width: 780px;
+}
+
+/* no desktop os segmentos aparecem no card ao lado; a frase fica para telas menores */
+.hero-segments-line {
+  display: none;
+  max-width: 620px;
+  margin: 20px 0 0;
+  color: var(--text-muted-strong);
+  font-size: 1.05rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.hero-segments {
+  padding: 28px 32px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.hero-segments ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hero-segments li {
+  padding-block: 14px;
+  border-top: 1px solid var(--border);
+  color: var(--text);
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+
+.hero-note {
+  max-width: 520px;
+  margin: 16px 0 0;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  line-height: 1.55;
 }
 
 .eyebrow,
@@ -1374,6 +1422,20 @@ section[id] {
 }
 
 /* TABLET / MOBILE */
+
+@media (max-width: 1023px) {
+  .hero {
+    display: block;
+  }
+
+  .hero-segments {
+    display: none;
+  }
+
+  .hero-segments-line {
+    display: block;
+  }
+}
 
 @media (max-width: 900px) {
   /* espaço para o botão fixo de WhatsApp não cobrir o fim do rodapé */
