@@ -7,8 +7,8 @@ import { ogSize } from "@/lib/og-meta";
 const colors = {
   bg: "#f6f4ef",
   text: "#15171a",
-  textMuted: "#565b63",
-  accent: "#1f4fd8",
+  textMuted: "#5f646b",
+  ink: "#15171a",
 };
 
 export async function renderOgImage() {
@@ -34,11 +34,11 @@ export async function renderOgImage() {
         }}
       >
         <div style={{ display: "flex", fontSize: 30, fontWeight: 700, letterSpacing: "-0.01em" }}>
-          NEXDROP<span style={{ color: colors.accent }}>.</span>
+          NEXDROP<span style={{ color: colors.ink }}>.</span>
         </div>
 
         <div style={{ display: "flex", flexDirection: "column" }}>
-          <div style={{ width: 96, height: 8, borderRadius: 4, background: colors.accent, marginBottom: 36 }} />
+          <div style={{ width: 96, height: 8, borderRadius: 4, background: colors.ink, marginBottom: 36 }} />
           <div style={{ display: "flex", flexDirection: "column", fontFamily: "Source Serif 4", fontSize: 68, lineHeight: 1.12, letterSpacing: "-0.01em" }}>
             <span>Sites profissionais para negócios de serviço.</span>
             <span>No ar em 1 a 3 dias.</span>

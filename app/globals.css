@@ -25,6 +25,9 @@
   --accent-soft: rgba(21, 23, 26, 0.06);
   --on-accent: var(--bg);
   --focus: var(--ink);
+  --hover-soft: rgba(21, 23, 26, 0.05);
+  --selection: rgba(21, 23, 26, 0.16);
+  --underline: rgba(21, 23, 26, 0.35);
 
   /* Sombras */
   --shadow: rgba(21, 23, 26, 0.08);
@@ -78,6 +81,11 @@ a {
 button,
 a {
   -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: var(--selection);
+  color: var(--text);
 }
 
 :focus-visible {
@@ -221,6 +229,7 @@ a {
 
 .button-secondary:hover {
   border-color: var(--text);
+  background: var(--hover-soft);
 }
 
 .text-link {
@@ -229,10 +238,10 @@ a {
   gap: 8px;
   width: max-content;
   max-width: 100%;
-  color: var(--accent);
+  color: var(--text);
   font-weight: 600;
   text-decoration: underline;
-  text-decoration-color: transparent;
+  text-decoration-color: var(--underline);
   text-underline-offset: 4px;
   transition: text-decoration-color 180ms ease;
 }
@@ -262,7 +271,7 @@ a {
 .section-kicker,
 .card-label {
   margin: 0 0 16px;
-  color: var(--accent);
+  color: var(--text-muted-strong);
   font-size: 0.95rem;
   font-weight: 600;
 }
@@ -311,7 +320,7 @@ a {
   flex: none;
   width: 18px;
   height: 18px;
-  color: var(--accent);
+  color: var(--text);
 }
 
 /* SECTIONS */
@@ -619,8 +628,15 @@ a {
   align-items: center;
   gap: 8px;
   margin-top: 28px;
-  color: var(--accent);
+  color: var(--text);
   font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--underline);
+  text-underline-offset: 4px;
+}
+
+.audience-summary > a:hover {
+  text-decoration-color: currentColor;
 }
 
 .audience-summary > a svg {
@@ -702,7 +718,7 @@ a {
 }
 
 .faq-section .split-heading a {
-  color: var(--accent);
+  color: var(--text);
   font-weight: 600;
   text-decoration: underline;
   text-underline-offset: 4px;
@@ -739,7 +755,7 @@ a {
 .faq-list summary svg {
   width: 20px;
   height: 20px;
-  color: var(--accent);
+  color: var(--text);
   transition: transform 220ms ease;
 }
 
@@ -883,7 +899,8 @@ a {
 }
 
 .social-links > a:hover {
-  border-color: var(--accent);
+  border-color: var(--border-strong);
+  background: var(--hover-soft);
 }
 
 .social-glyph {
@@ -893,7 +910,7 @@ a {
   height: 44px;
   border-radius: var(--radius-sm);
   background: var(--accent-soft);
-  color: var(--accent);
+  color: var(--text);
 }
 
 .social-glyph > svg {
@@ -978,7 +995,7 @@ a {
 
 .breadcrumbs a {
   text-decoration: underline;
-  text-decoration-color: transparent;
+  text-decoration-color: var(--underline);
   text-underline-offset: 3px;
 }
 
@@ -1112,8 +1129,11 @@ a {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  color: var(--accent);
+  color: var(--text);
   font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--underline);
+  text-underline-offset: 4px;
 }
 
 .project-back svg {
@@ -1153,7 +1173,7 @@ a {
 .deliverables-list svg {
   width: 20px;
   height: 20px;
-  color: var(--accent);
+  color: var(--text);
 }
 
 .internal-links-panel {
@@ -1245,7 +1265,7 @@ a {
 }
 
 .legal-content a {
-  color: var(--accent);
+  color: var(--text);
   text-decoration: underline;
   text-underline-offset: 4px;
 }
