@@ -59,7 +59,7 @@ export const faqs = [
   {
     question: "A NexDrop cria sites para quais tipos de negócio?",
     answer:
-      "Atendemos profissionais e negócios de serviço, como advogados, dentistas, clínicas, personal trainers, contadores, arquitetos, consultores e empresas locais. A estrutura é criada para cada negócio — não revendemos um template pronto.",
+      "Profissionais e negócios de serviço que dependem da confiança do cliente para fechar um atendimento. Os segmentos mais comuns estão na seção “Para quem criamos”.",
   },
 ] as const;
 

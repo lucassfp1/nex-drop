@@ -15,11 +15,11 @@ export function ProcessSection() {
         <div><p className="section-kicker">Processo</p><h2 id="process-title">Clareza do primeiro contato à publicação.</h2></div>
         <p>Você acompanha cada etapa, entende o que está sendo decidido e sabe qual é o próximo passo.</p>
       </Reveal>
-      <div className="process-list">
+      <ol className="process-list">
         {process.map(([number, title, text]) => (
-          <Reveal className="process-row" key={number}><span>{number}</span><h3>{title}</h3><p>{text}</p></Reveal>
+          <li className="process-row" key={number}><span aria-hidden="true">{Number(number)}</span><h3>{title}</h3><p>{text}</p></li>
         ))}
-      </div>
+      </ol>
     </section>
   );
 }

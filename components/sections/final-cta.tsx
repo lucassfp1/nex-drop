@@ -6,7 +6,6 @@ import { whatsappUrl } from "@/lib/site";
 export function FinalCta() {
   return (
     <section className="final-cta" aria-labelledby="final-cta-title">
-      <div className="hero-grid" aria-hidden="true" />
       <Reveal>
         <p className="section-kicker">A próxima decisão começa online</p>
         <h2 id="final-cta-title">Seu cliente está pesquisando.<span>O que ele encontra quando chega até você?</span></h2>

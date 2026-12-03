@@ -47,7 +47,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
       <article className="project-detail">
         <div className="project-detail-head">
           <Breadcrumbs items={[{ label: "Início", href: "/" }, { label: "Projetos", href: "/projetos" }, { label: project.name }]} />
-          <div className="project-detail-label"><span>{project.index}</span><p>{project.category} / {project.status}</p></div>
+          <div className="project-detail-label"><p>{project.category} · {project.status}</p></div>
           <h1>{project.name}</h1>
           <p className="project-lead">{project.summary}</p>
         </div>

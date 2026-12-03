@@ -23,7 +23,8 @@ export function SiteHeader() {
 
     const focusable = menuRef.current?.querySelectorAll<HTMLElement>("a[href], button:not([disabled])");
     const menuButton = menuButtonRef.current;
-    focusable?.[0]?.focus();
+    // Espera o navegador exibir o menu; antes disso o link ainda está invisível e não aceita foco.
+    const focusFrame = requestAnimationFrame(() => focusable?.[0]?.focus());
 
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.key === "Escape") {
@@ -48,6 +49,7 @@ export function SiteHeader() {
     window.addEventListener("keydown", onKeyDown);
 
     return () => {
+      cancelAnimationFrame(focusFrame);
       document.body.classList.remove("menu-is-open");
       window.removeEventListener("keydown", onKeyDown);
       menuButton?.focus();
@@ -94,14 +96,12 @@ export function SiteHeader() {
         aria-hidden={!menuOpen}
       >
         <nav aria-label="Navegação mobile">
-          {primaryNav.map((item, index) => (
+          {primaryNav.map((item) => (
             <Link key={item.href} href={item.href} onClick={() => setMenuOpen(false)} tabIndex={menuOpen ? 0 : -1}>
-              <span>0{index + 1}</span>
               {item.label}
             </Link>
           ))}
           <Link href="/contato" onClick={() => setMenuOpen(false)} tabIndex={menuOpen ? 0 : -1}>
-            <span>05</span>
             Contato
           </Link>
         </nav>

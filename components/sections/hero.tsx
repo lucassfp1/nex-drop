@@ -1,33 +1,35 @@
 import Link from "next/link";
-import { ArrowDown, ArrowUpRight } from "lucide-react";
+import { ArrowDown, ArrowUpRight, Check } from "lucide-react";
 import { whatsappUrl } from "@/lib/site";
 
-const niches = ["Advocacia", "Odontologia", "Clínicas", "Personal trainers", "Contabilidade", "Arquitetura", "Consultoria", "Negócios locais"];
+const deliverables = ["Layout pensado para o celular", "Botão de WhatsApp com mensagem pronta", "Estrutura técnica para indexação no Google"];
 
 export function Hero() {
   return (
-    <>
-      <section className="hero" aria-labelledby="hero-title">
-        <div className="hero-grid" aria-hidden="true" />
-        <div className="hero-glow" aria-hidden="true" />
-        <div className="hero-copy">
-          <p className="eyebrow">Design digital para negócios</p>
-          <h1 id="hero-title">Seu negócio pode ser excelente.<span>Seu site precisa provar isso.</span></h1>
-          <p className="hero-description">Criamos sites estratégicos para profissionais e empresas que querem transformar visitas em novos contatos.</p>
-          <div className="hero-actions">
-            <a className="button button-primary" href={whatsappUrl} target="_blank" rel="noreferrer">Quero um novo site <ArrowUpRight aria-hidden="true" /></a>
-            <Link className="button button-secondary" href="/#processo">Como funciona <ArrowDown aria-hidden="true" /></Link>
-          </div>
-          <ul className="hero-proof" aria-label="Diferenciais da NexDrop">
-            <li>Design estratégico</li><li>Mobile first</li><li>SEO ready</li>
-          </ul>
+    <section className="hero" aria-labelledby="hero-title">
+      <div className="hero-copy">
+        <p className="eyebrow">Criação de sites</p>
+        <h1 id="hero-title">Sites profissionais para negócios de serviço. No ar em 1 a 3 dias.</h1>
+        <p className="hero-description">
+          Cada site é desenhado para o seu negócio, funciona bem no celular e leva o cliente direto para o seu WhatsApp.
+        </p>
+        <div className="hero-actions">
+          <a className="button button-primary" href={whatsappUrl} target="_blank" rel="noreferrer">
+            Falar no WhatsApp <ArrowUpRight aria-hidden="true" />
+          </a>
+          <Link className="button button-secondary" href="/#processo">
+            Como funciona <ArrowDown aria-hidden="true" />
+          </Link>
         </div>
-      </section>
-      <div className="niche-strip" role="region" aria-label="Segmentos atendidos">
-        <div className="niche-track">
-          {[...niches, ...niches].map((niche, index) => <span key={`${niche}-${index}`} aria-hidden={index >= niches.length}>{niche} <i aria-hidden="true" /></span>)}
-        </div>
+        <ul className="hero-proof" aria-label="O que todo site inclui">
+          {deliverables.map((item) => (
+            <li key={item}>
+              <Check aria-hidden="true" />
+              {item}
+            </li>
+          ))}
+        </ul>
       </div>
-    </>
+    </section>
   );
 }

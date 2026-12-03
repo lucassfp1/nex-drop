@@ -28,27 +28,20 @@ export function AudiencesSection() {
         <div><p className="section-kicker">Estrutura sob medida</p><h2 id="audiences-title">O necessário para apresentar melhor o seu negócio.</h2></div>
         <p>Sem pacotes genéricos. A NexDrop reúne estratégia, design e desenvolvimento em uma única direção.</p>
       </Reveal>
-      <Reveal className="expertise-console">
-        <div className="glass-console-bar">
-          <span><i aria-hidden="true" /> Sistema de projeto NexDrop</span>
-          <span>Estratégia / Design / Entrega</span>
+      <Reveal className="expertise-layout">
+        <div className="audience-summary">
+          <p className="card-label">Para quem criamos</p>
+          <h3>Profissionais e empresas que vendem confiança antes do serviço.</h3>
+          <ul>{audiences.map((audience) => <li key={audience}>{audience}</li>)}</ul>
+          <Link href="/servicos">Conhecer os serviços <ArrowUpRight aria-hidden="true" /></Link>
         </div>
-        <div className="expertise-layout">
-          <div className="audience-summary">
-            <span className="console-label">Para quem criamos</span>
-            <h3>Profissionais e empresas que vendem confiança antes do serviço.</h3>
-            <ul>{audiences.map((audience) => <li key={audience}>{audience}</li>)}</ul>
-            <Link href="/servicos">Conhecer os serviços <ArrowUpRight aria-hidden="true" /></Link>
-          </div>
-          <div className="capability-list">
-            {capabilities.map(({ title, text, icon: Icon }, index) => (
-              <article key={title}>
-                <span>0{index + 1}</span>
-                <span className="capability-icon"><Icon aria-hidden="true" /></span>
-                <div><h3>{title}</h3><p>{text}</p></div>
-              </article>
-            ))}
-          </div>
+        <div className="capability-list">
+          {capabilities.map(({ title, text, icon: Icon }) => (
+            <article key={title}>
+              <span className="capability-icon"><Icon aria-hidden="true" /></span>
+              <div><h3>{title}</h3><p>{text}</p></div>
+            </article>
+          ))}
         </div>
       </Reveal>
     </section>

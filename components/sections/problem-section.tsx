@@ -17,7 +17,6 @@ export function ProblemSection() {
       <div className="problem-list">
         {problems.map(({ number, title, text, icon: Icon }) => (
           <Reveal className="problem-row" key={number}>
-            <span className="problem-index">{number}</span>
             <span className="problem-icon"><Icon aria-hidden="true" /></span>
             <h3>{title}</h3>
             <p>{text}</p>

@@ -11,9 +11,9 @@ export function FaqSection() {
         <p>Ainda ficou com alguma dúvida? <Link href="/contato">Converse com a NexDrop</Link>.</p>
       </Reveal>
       <Reveal className="faq-list">
-        {faqs.map((faq, index) => (
+        {faqs.map((faq) => (
           <details key={faq.question}>
-            <summary><span>0{index + 1}</span><strong>{faq.question}</strong><Plus aria-hidden="true" /></summary>
+            <summary><strong>{faq.question}</strong><Plus aria-hidden="true" /></summary>
             <div className="faq-answer"><p>{faq.answer}</p></div>
           </details>
         ))}

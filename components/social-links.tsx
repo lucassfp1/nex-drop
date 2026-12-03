@@ -1,4 +1,4 @@
-import { ArrowUpRight, Mail, MessageCircle, Phone } from "lucide-react";
+import { ArrowUpRight, Mail, MessageCircle } from "lucide-react";
 import { siteConfig, whatsappUrl } from "@/lib/site";
 
 function InstagramGlyph() {
@@ -15,9 +15,8 @@ function InstagramGlyph() {
 
 function WhatsAppGlyph() {
   return (
-    <span className="social-glyph social-glyph-whatsapp" aria-hidden="true">
+    <span className="social-glyph" aria-hidden="true">
       <MessageCircle />
-      <Phone />
     </span>
   );
 }

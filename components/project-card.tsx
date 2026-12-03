@@ -16,7 +16,7 @@ export function ProjectCard({ project, featured = false, minimal = false }: { pr
         <span>Ver case</span>
       </Link>
       <div className="project-meta">
-        <p><span>{project.index}</span> / {project.category}</p>
+        <p>{project.category}</p>
         <p>{project.status}</p>
       </div>
       <div className="project-copy">

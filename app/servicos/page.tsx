@@ -31,8 +31,8 @@ export default function ServicesPage() {
           <p>O escopo final depende do objetivo do seu negócio. Você recebe uma proposta específica, não um pacote genérico.</p>
         </div>
         <div className="deliverables-list">
-          {deliverables.map(([title, text], index) => (
-            <article key={title}><span>0{index + 1}</span><div><h3>{title}</h3><p>{text}</p></div><Check aria-hidden="true" /></article>
+          {deliverables.map(([title, text]) => (
+            <article key={title}><div><h3>{title}</h3><p>{text}</p></div><Check aria-hidden="true" /></article>
           ))}
         </div>
         <div className="internal-links-panel">
