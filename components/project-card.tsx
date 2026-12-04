@@ -3,6 +3,12 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import type { Project } from "@/lib/content";
 
+// Larguras reais do card (ver .section, --page-gutter e o grid de .projects-list):
+// até 640px a seção tem 16px de margem em cada lado; acima disso, 20px até o
+// conteúdo chegar a 1200px. Em duas colunas, o espaço entre elas é de 32px.
+const featuredSizes = "(max-width: 640px) calc(100vw - 32px), (max-width: 1240px) calc(100vw - 40px), 1200px";
+const gridSizes = "(max-width: 640px) calc(100vw - 32px), (max-width: 1240px) calc(50vw - 36px), 584px";
+
 export function ProjectCard({ project, featured = false, minimal = false }: { project: Project; featured?: boolean; minimal?: boolean }) {
   return (
     <article className={`project-card${featured ? " is-featured" : ""}${minimal ? " is-minimal" : ""}${project.trimArtboard ? " has-artboard-trim" : ""}${project.wideArtwork ? " has-wide-artwork" : ""}`}>
@@ -10,7 +16,8 @@ export function ProjectCard({ project, featured = false, minimal = false }: { pr
         <Image
           src={project.image}
           alt={project.imageAlt}
-          sizes={featured ? "(max-width: 768px) 94vw, 72vw" : "(max-width: 768px) 94vw, 46vw"}
+          sizes={featured ? featuredSizes : gridSizes}
+          quality={90}
           placeholder="blur"
         />
         <span>Ver case</span>

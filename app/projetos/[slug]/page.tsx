@@ -54,7 +54,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
         </div>
 
         <div className={`project-detail-image${project.trimArtboard ? " has-artboard-trim" : ""}`}>
-          <Image src={project.image} alt={project.imageAlt} preload sizes="(max-width: 768px) 94vw, 88vw" placeholder="blur" />
+          <Image src={project.image} alt={project.imageAlt} preload sizes="(max-width: 640px) calc(100vw - 32px), (max-width: 1240px) calc(100vw - 40px), 1200px" quality={90} placeholder="blur" />
         </div>
 
         <div className="project-detail-content">
