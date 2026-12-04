@@ -1,4 +1,5 @@
 import type { StaticImageData } from "next/image";
+import capaNexdropSolar from "@/assets/projects/capa-nexdrop-solar.webp";
 
 export type Project = {
   slug: string;
@@ -18,7 +19,27 @@ export type Project = {
   wideArtwork?: boolean;
 };
 
-export const projects: Project[] = [];
+export const projects: Project[] = [
+  {
+    slug: "nexdrop-solar",
+    index: "01",
+    name: "NexDrop Solar",
+    category: "Energia solar",
+    status: "Projeto demonstrativo",
+    summary: "Site para empresa de energia solar, com foco em pedidos de orçamento pelo WhatsApp.",
+    overview:
+      "Demonstração criada pela NexDrop para mostrar como uma instaladora pode apresentar seus serviços e explicar as regras do setor.",
+    objective: "Facilitar o pedido de orçamento e responder às dúvidas mais comuns antes da conversa.",
+    direction:
+      "Visual escuro, fotografia ao entardecer e amarelo nos botões principais. As imagens são ilustrativas.",
+    tags: ["Landing page", "Responsivo", "WhatsApp", "Perguntas frequentes"],
+    image: capaNexdropSolar,
+    imageAlt: "Site NexDrop Solar no computador e no celular, com uma casa com painéis solares",
+    externalUrl: "https://nexdrop-solar.vercel.app",
+    // A capa já tem o navegador e o celular perto das bordas: mostrar inteira, sem corte.
+    wideArtwork: true,
+  },
+];
 
 // Segmentos atendidos: usados no hero e no bloco "Para quem criamos".
 export const segments = [
