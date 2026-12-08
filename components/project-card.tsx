@@ -9,14 +9,15 @@ import type { Project } from "@/lib/content";
 const featuredSizes = "(max-width: 640px) calc(100vw - 32px), (max-width: 1240px) calc(100vw - 40px), 1200px";
 const gridSizes = "(max-width: 640px) calc(100vw - 32px), (max-width: 1240px) calc(50vw - 36px), 584px";
 
-export function ProjectCard({ project, featured = false, minimal = false }: { project: Project; featured?: boolean; minimal?: boolean }) {
+// `sizes` opcional: a home usa uma grade própria e informa a largura real do card.
+export function ProjectCard({ project, featured = false, minimal = false, sizes }: { project: Project; featured?: boolean; minimal?: boolean; sizes?: string }) {
   return (
     <article className={`project-card${featured ? " is-featured" : ""}${minimal ? " is-minimal" : ""}${project.trimArtboard ? " has-artboard-trim" : ""}${project.wideArtwork ? " has-wide-artwork" : ""}`}>
       <Link href={`/projetos/${project.slug}`} className="project-image" style={project.wideArtwork ? { aspectRatio: `${project.image.width} / ${project.image.height}` } : undefined} aria-label={`Ver case ${project.name}`}>
         <Image
           src={project.image}
           alt={project.imageAlt}
-          sizes={featured ? featuredSizes : gridSizes}
+          sizes={sizes ?? (featured ? featuredSizes : gridSizes)}
           quality={90}
           placeholder="blur"
         />
