@@ -1,5 +1,9 @@
 import type { StaticImageData } from "next/image";
 import capaNexdropSolar from "@/assets/projects/capa-nexdrop-solar.webp";
+import capaNexdropMecanica from "@/assets/projects/capa-nexdrop-mecanica.webp";
+
+// CONFIRMAR URL REAL
+const nexdropMecanicaUrl = "https://nexdrop-mecanic.vercel.app";
 
 export type Project = {
   slug: string;
@@ -37,6 +41,28 @@ export const projects: Project[] = [
     imageAlt: "Site NexDrop Solar no computador e no celular, com uma casa com painéis solares",
     externalUrl: "https://nexdrop-solar.vercel.app",
     // A capa já tem o navegador e o celular perto das bordas: mostrar inteira, sem corte.
+    wideArtwork: true,
+  },
+  {
+    slug: "nexdrop-mecanica",
+    index: "02",
+    name: "NexDrop Mecânica",
+    category: "Oficina mecânica",
+    status: "Projeto demonstrativo",
+    summary:
+      "Site de demonstração para oficinas, com orçamento pelo WhatsApp, avaliações do Google e mapa de localização.",
+    overview:
+      "Demonstração criada pela NexDrop para mostrar como uma oficina pode apresentar seus serviços. A empresa do site é fictícia.",
+    objective:
+      "Levar o visitante a pedir orçamento pelo WhatsApp, com avaliações do Google e mapa para quem quer conhecer a oficina.",
+    direction:
+      "Visual escuro, fotografia de oficina e vermelho nos botões principais. As imagens e os dados marcados como exemplo são ilustrativos.",
+    tags: ["Landing page", "Responsivo", "WhatsApp", "Avaliações do Google", "Mapa"],
+    image: capaNexdropMecanica,
+    imageAlt:
+      "Mockup do site NexDrop Mecânica em desktop e celular: página inicial com chamada para agendar no WhatsApp",
+    externalUrl: nexdropMecanicaUrl,
+    // Mesmo enquadramento da capa do Solar: mostrar inteira, sem corte.
     wideArtwork: true,
   },
 ];
